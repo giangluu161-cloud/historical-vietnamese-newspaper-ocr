@@ -1,0 +1,11 @@
+# Main Qwen3 notebook on a Colab GPU runtime with CUDA PyTorch installed.
+# The CPU score checker uses only the standard library.
+transformers==4.57.6
+accelerate>=1.10,<2
+bitsandbytes>=0.48.2,<0.51
+rapidfuzz==3.14.1
+huggingface_hub>=0.34,<1
+pyarrow>=16
+pandas>=2
+Pillow>=10
+numpy>=1.26

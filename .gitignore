@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+*.parquet
+*.zip
+*.safetensors
+*.pt
+*.bin
+desktop.ini
+.DS_Store
+Reruns/
+predictions/
