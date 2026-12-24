@@ -1,0 +1,6 @@
+method,pages,CER_pct,WER_pct
+ocr_formatting_autocontrast_cutoff1_results,30,17.090141389512496,32.38130943048976
+ocr_formatting_binarize_otsu_results,30,27.873507679041346,37.756041034729556
+ocr_formatting_dilate_results,30,41.154606681435006,51.886438771684674
+ocr_formatting_sharpen_unsharp_results,30,17.58671444076062,33.14474625950036
+ocr_formatting_upscale2x_results,30,28.362647001977372,48.41689103984186

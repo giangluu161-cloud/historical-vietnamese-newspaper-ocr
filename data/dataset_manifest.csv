@@ -1,0 +1,51 @@
+image_id,newspaper,year,issue_number,pdf_page_number,crop_side,split
+PH_001_p010,Phong Hoa,1932,1,10,full,test
+PH_007_p018,Phong Hoa,1932,7,18,full,dev
+PH_009_p021,Phong Hoa,1932,9,21,full,test
+PH_013_p004,Phong Hoa,1932,13,4,full,test
+PH_026_p004,Phong Hoa,1932,26,4,full,test
+PH_045_p002,Phong Hoa,1933,45,2,full,dev
+PH_048_p008,Phong Hoa,1933,48,8,full,dev
+PH_063_p007,Phong Hoa,1933,63,7,full,test
+PH_076_p012,Phong Hoa,1933,76,12,full,test
+PH_078_p013,Phong Hoa,1933,78,13,full,dev
+PH_080_p006,Phong Hoa,1934,80,6,full,dev
+PH_081_p015,Phong Hoa,1934,81,15,full,dev
+PH_097_p009,Phong Hoa,1934,97,9,full,dev
+PH_113_p009,Phong Hoa,1934,113,9,full,test
+PH_122_p008,Phong Hoa,1934,122,8,full,dev
+PH_132_p016,Phong Hoa,1935,132,16,full,dev
+PH_133_p008,Phong Hoa,1935,133,8,full,dev
+PH_139_p005,Phong Hoa,1935,139,5,full,dev
+PH_150_p012,Phong Hoa,1935,150,12,full,dev
+PH_158_p001,Phong Hoa,1935,158,1,full,dev
+PH_170_p010,Phong Hoa,1936,170,10,full,test
+PH_171_p002,Phong Hoa,1936,171,2,full,dev
+PH_179_p012,Phong Hoa,1936,179,12,full,dev
+PH_185_p002,Phong Hoa,1936,185,2,full,test
+PH_186_p004,Phong Hoa,1936,186,4,full,test
+PNTV_009_p013_R,Phu Nu Tan Van,1929,9,13,R,test
+PNTV_016_p007_L,Phu Nu Tan Van,1929,16,7,L,dev
+PNTV_020_p002_R,Phu Nu Tan Van,1929,20,2,R,dev
+PNTV_028_p012_L,Phu Nu Tan Van,1929,28,12,L,dev
+PNTV_059_p013_L,Phu Nu Tan Van,1930,59,13,L,test
+PNTV_061_p017,Phu Nu Tan Van,1930,61,17,full,test
+PNTV_062_p003_R,Phu Nu Tan Van,1930,62,3,R,test
+PNTV_078_p010_L,Phu Nu Tan Van,1930,78,10,L,dev
+PNTV_091_p008_L,Phu Nu Tan Van,1931,91,8,L,test
+PNTV_098_p010_L,Phu Nu Tan Van,1931,98,10,L,dev
+PNTV_100_p015_R,Phu Nu Tan Van,1931,100,15,R,test
+PNTV_112_p012_L,Phu Nu Tan Van,1931,112,12,L,dev
+PNTV_115_p017_R,Phu Nu Tan Van,1932,115,17,R,dev
+PNTV_137_p001,Phu Nu Tan Van,1932,137,1,full,test
+PNTV_162_p001,Phu Nu Tan Van,1932,162,1,full,dev
+PNTV_168_p014_R,Phu Nu Tan Van,1932,168,14,R,dev
+PNTV_209_p016_L,Phu Nu Tan Van,1933,209,16,L,dev
+PNTV_210_p008_R,Phu Nu Tan Van,1933,210,8,R,dev
+PNTV_219_p014,Phu Nu Tan Van,1933,219,14,full,test
+PNTV_223_p008_R,Phu Nu Tan Van,1933,223,8,R,test
+PNTV_234_p006_R,Phu Nu Tan Van,1934,234,6,R,dev
+PNTV_238_p013_L,Phu Nu Tan Van,1934,238,13,L,dev
+PNTV_243_p008_L,Phu Nu Tan Van,1934,243,8,L,dev
+PNTV_255_p011_R,Phu Nu Tan Van,1934,255,11,R,test
+PNTV_256_p006_R,Phu Nu Tan Van,1934,256,6,R,dev
