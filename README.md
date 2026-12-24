@@ -4,6 +4,20 @@ How well can OCR systems read multi-column Vietnamese newspapers from 1929–193
 
 [Dataset on Hugging Face](https://huggingface.co/datasets/GiangLuu/historical-vietnamese-newspaper-ocr) · [Final notebook](notebooks/test/Qwen_test20_Colab.ipynb) · [Test scores](results/test/comparison_test.csv) · [Error analysis](docs/error_analysis.md)
 
+## Quick demo
+
+Two executed notebooks with saved outputs are available
+for inspecting the dataset and evaluation results without
+running OCR inference or requiring a GPU.
+
+| Notebook | Description |
+|---|---|
+| [Dataset demo](notebooks/dataset_demo.ipynb) | Load the dataset from Hugging Face, verify all 50 image–transcription pairs and preview a sample. |
+| [Results demo](notebooks/results_demo.ipynb) | Recompute CER and WER from saved edit counts, visualize the results and examine the sensitivity to one influential page. |
+
+Both notebooks include saved outputs and can be viewed
+directly on GitHub.
+
 ## Reproduce the results
 
 ### Check the recorded scores on CPU
